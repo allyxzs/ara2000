@@ -1,0 +1,10 @@
+{
+  "area_m2": 120,
+  "rooms": 6,
+  "residents": 3,
+  "pets": 1,
+  "tasks_day": 8,
+  "privacy": 7,
+  "budget_k": 18,
+  "stairs": 1
+}
